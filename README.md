@@ -1,6 +1,9 @@
 # GHW — Copilot “choose your own adventure” CLI
 
-Small terminal game for MLH Global Hack Week (**Use GitHub Copilot to Build a Simple Application**).
+Small terminal game for MLH Global Hack Week:
+
+- **Use GitHub Copilot to Build a Simple Application**
+- **Use GitHub Copilot to complete any of this week’s challenges** ([Discussion #1](https://github.com/wraithen0/ghw-copilot-cyoa/discussions/1))
 
 Built with **GitHub Copilot** in VS Code: scene graph, input validation, and win/loss messages were iterated via Copilot chat + inline suggestions on top of a handwritten skeleton.
 

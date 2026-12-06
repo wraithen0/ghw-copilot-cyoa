@@ -1,6 +1,9 @@
 # How Copilot was used
 
-Challenge: **Use GitHub Copilot to Build a Simple Application** (GHW Builders Week).
+Challenges (GHW Builders Week):
+
+- **Use GitHub Copilot to Build a Simple Application**
+- **Use GitHub Copilot to complete any of this week’s challenges** — build shared in repo Discussions (Show and tell).
 
 1. Wrote a one-line goal in VS Code: *“Python CLI choose-your-own-adventure with dataclasses and no third-party deps.”*
 2. Used **Copilot inline** to flesh out `Scene` / `Choice` types and the scene builder table.
